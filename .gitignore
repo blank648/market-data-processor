@@ -42,15 +42,13 @@ tsan_output.txt
 app_output.txt
 benchmark_results.json
 coverage.info
+coverage_filtered.info
+coverage_html/
 full_results.xml
 health.json
 health_report.json
 tsan_results.xml
 
-# IDE
-.idea/
-.vscode/
-*.swp
 .claudeignore
 
 # Keep baseline benchmarks
